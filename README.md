@@ -4,7 +4,7 @@
 
 We built a 3-phase multi-agent swarm to hunt for undocumented, unpublished adverse drug reactions across 12 modern blockbuster drugs—and uncovered something even more striking: **every apparent "blockbuster novel safety signal" (up to ROR = 1,892.7) collapsed under case-level forensic inspection into previously undocumented FDA, Health Canada, or EMA database corruption, E2B cloning loops, or regulatory coding distortions**—one of which has already contaminated peer-reviewed pharmacovigilance literature.
 
-Read the full red-team-verified dossier in **[REPORT.md](REPORT.md)**.
+Read the full red-team-verified dossier in **[REPORT.md](REPORT.md)** or explore the interactive site with live `api.fda.gov` verification at **[chiefautism.github.io/fda-faers-forensics](https://chiefautism.github.io/fda-faers-forensics/)**.
 
 ---
 
